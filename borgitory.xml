@@ -13,7 +13,7 @@
   <Category>Backup: Cloud: Tools: Status:Beta</Category>
   <TemplateURL>https://raw.githubusercontent.com/mlapaglia/Unraid-Templates/refs/heads/main/borgitory.xml</TemplateURL>
   <WebUI>http://[IP]:[PORT:8000]</WebUI>
-  <Icon>https://i.imgur.com/0rqIQ95.png</Icon>
+  <Icon>https://raw.githubusercontent.com/mlapaglia/Unraid-Templates/main/images/borgitory-icon.png</Icon>
   <ExtraParams>--cap-add SYS_ADMIN</ExtraParams>
   <Config Name="HTTP" Target="8000" Default="" Mode="tcp" Description="" Type="Port" Display="always" Required="true" Mask="false" />
   <Config Name="Borg Repositories" Target="/mnt/repos" Default="" Mode="rw" Description="For a single Borg repository this can be the root of that repository. As many repositories can be mounted as additional volumes also. Every repository must be mounted inside of /mnt/" Type="Path" Display="always" Required="false" Mask="false" />
